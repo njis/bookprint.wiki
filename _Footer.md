@@ -1,16 +1,6 @@
-安全のためVBAなどのマクロは不使用。
-.xlsxm ではなく.xlsx で動かすことができるエクセルの簡易マクロ機能「オフィススクリプト（2023年搭載）」使用。
-
-function main(workbook: ExcelScript.Workbook) {
-	let selectedSheet = workbook.getActiveWorksheet();
-	selectedSheet.getRange("F1").copyFrom(selectedSheet.getRange("F5"), ExcelScript.RangeCopyType.values, false, false);
-}
-
-F5をコピーしてF1へ値のみペーストするスクリプト。
-同様のボタンがもう1個あります。それだけです。
-
-
-
-
+拡張子.xlsm .xlsb ではない.xlsx ですからVBAなどの万能マクロは不使用ということがわかると思います。
+安全に使える Office Script（簡易マクロ 搭載2023年）を使用し「値のみコピー＆ペースト」をボタン化しています。
+マクロの中身はコードではなく「1. 範囲のコピー」と表示されるので、操作記録が未編集であることがわかります。
+安全性を説明しました。
 
 
